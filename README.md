@@ -203,7 +203,6 @@ Working on portability improvements in Valkey, an open-source high-performance d
 | :--- | :--- |
 | OCI Application Integration | Professional |
 | Fusion AI Agent Studio Developer | Professional |
-| Redwood Application Developer | Associate |
 | OCI AI Foundations | Associate |
 | Agentic AI Foundations | Associate |
 
